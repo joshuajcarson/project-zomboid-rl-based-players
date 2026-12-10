@@ -24,3 +24,5 @@
   2. The skill_health alert repeated every 50 rows; it now fires only when a new failing use arrives.
 - Fix: a mobility probe under `--fixes`. After each reset, the character walks toward the shelf for 3 game seconds; if it moved less than 1 tile, the spawn is redrawn (up to 3 times) and the redraw is logged as `probe_fail`. Side effect: each episode starts with up to 3 s of walking toward the shelf, the same for both arms.
 - MILESTONE IMPACT: none (HBfix4 next, same criteria).
+- Validity notes (RECONSTRUCTED 2026-12-10 from this card): episode 5 was frozen (fenced-in spawn) and produced most of the loot failures; the watchdog check that caught it was added during the run; not an arm comparison.
+- Follow-ups / next experiment (RECONSTRUCTED 2026-12-10 from this card): HBfix4 (done, FAILURE).

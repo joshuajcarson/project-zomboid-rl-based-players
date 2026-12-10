@@ -38,3 +38,4 @@
   4. The survey lists only the 8 nearest containers.
   5. The seeded shelf accumulates items across episodes (persistent world), so supplies grow during a session. This is equal for all arms.
 - MILESTONE IMPACT: modify. H-B moves to 'provisional pass, confirmation session pending' (not done until the 3-session pool holds). Add to H-B's next steps: fix thirst, the survey cap and shelf accumulation before any further scenario; improve the planner's loot choice.
+- Follow-ups / next experiment (RECONSTRUCTED 2026-12-10 from this card): HB3 confirmation session (done, SUCCESS); scenario fixes HBfix to HBfix6 (done).

@@ -31,3 +31,5 @@
   2. The planner prefers big piles far away over a small nearby one even after failures, a planner-quality issue for H-B2 (show distance and reachability, or remember failures across episodes).
   3. Two watchdog checks added: `stray_supplies` and `skill_health`. Replayed on this run, they alert in episode 1.
 - MILESTONE IMPACT: none (H-B2 preparation continues; HBfix2 reruns with clearnear and the same criteria).
+- Validity notes (RECONSTRUCTED 2026-12-10 from this card): leftover seeds reappeared on the server boot, so the start state was not the intended one although the watchdog of that day did not alert; the loot rate is contaminated by them. Not an arm comparison.
+- Follow-ups / next experiment (RECONSTRUCTED 2026-12-10 from this card): HBfix2 (done, INCONCLUSIVE).

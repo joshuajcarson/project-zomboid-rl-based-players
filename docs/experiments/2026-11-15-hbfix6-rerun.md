@@ -25,3 +25,5 @@
   Each failure state became a watchdog check (`stray_supplies`, `skill_health`, `immobile`).
 - Unexpected learnings: most of the failures came from the world, not the skills: persistent state, unsaved edits, fenced-in pockets, and loot-proof natural containers.
 - MILESTONE IMPACT: modify. H-B2 can be built on the `--fixes` scenario. Its first experiment: re-run the H-B comparison (llm / rule / idle) on the fixed scenario, where thirst and drink now matter, before making the scenario harder.
+- Validity notes (RECONSTRUCTED 2026-12-10 from this card): watchdog clean, full 45 minutes; not an arm comparison (8 episodes per arm). Reliability is shown only for the seeded shelf and containers within 12 tiles of it.
+- Follow-ups / next experiment (RECONSTRUCTED 2026-12-10 from this card): HB-F (done, INCONCLUSIVE).

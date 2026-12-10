@@ -15,3 +15,5 @@
 - Verdict: **SUCCESS** against the pre-registered criteria (eat and loot >= 70% with >= 5 applicable uses; drink had < 5 applicable uses and is reported, not judged; 100% valid; 2.55 s median; no crash).
 - Unexpected learnings: 1. with reachable supplies the planner looted far less (10) and ate far more (36): it got what it needed in one trip; 2. drink remains untested in planner runs (scenario never makes thirst matter); 3. the whole H-B0 chain (HB0 -> HB0f) traced loot failures to: rotten/client-only items, renumbering, unsuitable containers, and unreachable containers whose failed path drops the action queue.
 - MILESTONE IMPACT: H-B0 gate PASSED; H-B (planner vs rule planner vs idle on survival) is next. Caveat to carry: drink untested; supplies placed in a known reachable container.
+- Validity notes (RECONSTRUCTED 2026-12-10 from this card): no crash; single session, no arms compared. Loot rests on 10 uses at one hand-picked reachable shelf, so it says nothing about arbitrary containers; drink had 0 applicable uses.
+- Follow-ups / next experiment (RECONSTRUCTED 2026-12-10 from this card): H-B (done, SUCCESS after HB3).

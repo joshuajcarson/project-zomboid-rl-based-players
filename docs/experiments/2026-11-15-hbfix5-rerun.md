@@ -17,7 +17,7 @@
 - Cause: the planner walked to the next building (about 30 tiles) and looted 5 different natural counters in a row, each ending in 2 s with nothing taken. Per-container memory cannot stop this when there are 7 such containers. These containers are not part of the scenario: they can be walked to, but they are never looted.
 - Fix (scenario definition): with `--fixes`, both planners see only containers within 12 tiles of the seeded container ("the supplies are in this building"). The rows log the filtered list, so the watchdog's stray check therefore only covers that radius, and the clearnear radius (45) still covers the old seeds.
 - MILESTONE IMPACT: none (HBfix6 next, same criteria).
-- Numbers: RECONSTRUCTED by the 2026-11-15 daily review, from the journal only: run stopped at episode 3 (74 rows in the data file) with an immobile alert; per-skill counts and deaths were not recorded on this card (UNKNOWN, a later session can compute them from the data file).
+- Numbers (RECONSTRUCTED 2026-12-10 from `hbfix5.jsonl`): 3 finished episodes (llm, rule, llm) plus an unfinished 4th (rule); 1 death (episode 1, llm); planner 25/25 valid. Skill effects (the watchdog's definitions): loot 3/10 (llm 2/9, rule 1/1), eat 5/5, drink 2/2, bandage 2/2. All 7 failed loots are in episode 3, after that episode's first loot had already taken the supplies; 6 of them ended in 2 s.
 - Unexpected learnings: failure memory per container cannot cope with 7 loot-proof natural counters in the next building; the scenario had to define which containers exist.
 - Validity notes: run invalid by design (scenario alert), stopped per the pre-registered rule; not evidence for any planner comparison.
 - Follow-ups / next experiment: HBfix6 (done, SUCCESS).

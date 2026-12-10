@@ -16,3 +16,5 @@
 - Diagnosis (not pre-registered): the planner chooses 'container N' from the survey it saw, but the character keeps moving during the ~2.8 s decision and `loot` renumbers containers by distance at execution, so it often walks to a different (empty) container. Fix: loot by the chosen container's coordinates.
 - Unexpected learnings: 1. bandage works on its first real chance (4/4); 2. apples kept thirst near 0 so drink was never needed; 3. the planner looted a lot (66): seeded supplies made loot attractive and the index mismatch kept it 'failing' and retrying.
 - MILESTONE IMPACT: none to acceptance; next HB0d (loot by coordinates), same criteria.
+- Validity notes (RECONSTRUCTED 2026-12-10 from this card): ran its full 30 minutes, 0 crashes; single session, no arms compared. Drink had 0 applicable uses, so it is untested here.
+- Follow-ups / next experiment (RECONSTRUCTED 2026-12-10 from this card): HB0d (loot by coordinates; done, FAILURE).

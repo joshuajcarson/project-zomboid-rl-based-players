@@ -28,3 +28,5 @@
   3. Multi-container squares break loot by coordinates.
 - Fix: the survey reports `ci` (the container's index on its square), and `lootat|x|y|ci` loots that container. With `--fixes`, failed containers are remembered for the whole session (the world is fixed); the planner sees "[looting here failed earlier]".
 - MILESTONE IMPACT: none (HBfix3 reruns with the fix and the same criteria).
+- Validity notes (RECONSTRUCTED 2026-12-10 from this card): watchdog clean; not an arm comparison. All 9 loot failures were natural containers outside the scenario, so 68% understates loot at the seeded shelf (18/18).
+- Follow-ups / next experiment (RECONSTRUCTED 2026-12-10 from this card): HBfix3 (done, FAILURE).

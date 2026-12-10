@@ -22,3 +22,5 @@
   - The seeded container is never blacklisted for the session.
 - Unexpected learnings: the counters in the other building can be walked to (the character got there), but every loot there ends in 2 s with nothing taken. Those items are probably not transferable this way; not investigated (natural world containers are out of scope for this scenario).
 - MILESTONE IMPACT: none (HBfix5 next, same criteria).
+- Validity notes (RECONSTRUCTED 2026-12-10 from this card): invalid as a skill test: stopped by the pre-registered rule after 2 episodes; not an arm comparison.
+- Follow-ups / next experiment (RECONSTRUCTED 2026-12-10 from this card): HBfix5 (done, FAILURE).
