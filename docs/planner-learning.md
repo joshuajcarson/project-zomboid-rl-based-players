@@ -45,7 +45,7 @@ Working hypothesis, from the evidence so far:
 Evidence so far:
 - planner latency is about 3 s, fine for strategy and fatal for melee;
 - the scripted fighter does the fighting in all hybrid runs;
-- the planner manages needs better than the rule planner (pooled needs 0.20 vs 0.30 in H-B, 0.16 vs 0.30 in HB-F) but dies slightly more often;
+- the planner manages needs better than the rule planner (pooled needs 0.20 vs 0.30 in H-B, 0.17 vs 0.33 in HB-F) but dies more often in HB-F (0.19 vs 0.08; equal in H-B);
 - the planner's mistakes are judgement mistakes (over-gathering, chasing far piles), the kind lessons should fix.
 
 How each experiment feeds this question. Every H-track card adds a line **"division of labour:"** saying which behaviours decided the outcome and whether they came from a skill or from the planner. Planned probes:
